@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bubble Pop Advanced</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white flex flex-col items-center justify-center h-screen select-none overflow-hidden">
+
+  <!-- Title + Score -->
+  <div class="text-center mb-2">
+    <h1 class="text-3xl font-bold text-pink-400">Bubble Pop Advanced</h1>
+    <p class="text-gray-400 text-sm">Trajectory, Power-Ups, and Combos 🎯</p>
+    <p id="score" class="text-yellow-400 mt-1">Score: 0</p>
+  </div>
+
+  <!-- Game Board -->
+  <svg id="game" width="400" height="600"
+    class="rounded-lg border-4 border-gray-700 bg-gradient-to-b from-gray-800 to-black shadow-md">
+  </svg>
+
+  <!-- Next Bubbles -->
+  <div id="nextBubbles" class="flex gap-2 mt-3"></div>
+
+  <!-- Abilities -->
+  <div class="mt-4 flex gap-2 flex-wrap justify-center">
+    <button class="px-3 py-1 bg-indigo-600 rounded hover:bg-indigo-500" data-ability="multicolor">🌈 Multi-Color</button>
+    <button class="px-3 py-1 bg-red-600 rounded hover:bg-red-500" data-ability="bomb">💣 Bomb</button>
+    <button class="px-3 py-1 bg-yellow-600 rounded hover:bg-yellow-500" data-ability="line">🔪 Line Clear</button>
+    <button class="px-3 py-1 bg-teal-600 rounded hover:bg-teal-500" data-ability="slow">🐢 Slow Time</button>
+    
+    <button class="px-3 py-1 bg-green-600 rounded hover:bg-green-500" data-ability="freeze">🧊 Freeze Grid</button>
+  </div>
+
+  <script type="module" src="./js/abilities.js"></script>
+  <script type="module" src="./js/game.js"></script>
+</body>
+</html>
